@@ -2051,3 +2051,45 @@ html.is-nav-load .walking-loader {
 .lang-switch .nav-contact:focus-visible {
   opacity: 0.6;
 }
+
+/* ---------- About page: the homepage's look (same surfaces, same quiet header, same labels) ---------- */
+html[data-theme="dark"] body[data-seo-page="about"] {
+  --m: clamp(20px, 4.6vw, 80px);
+  --ink: var(--c-tint-e8e8ea);
+  --ink-dim: var(--c-tint-e8e8ea-a58);
+  --line: var(--c-tint-e8e8ea-a16);
+  background: var(--c-tint-27262b);
+  color: var(--ink);
+}
+/* the header: the name, contact and the languages, in plain words like "Menu +" on the homepage */
+body[data-seo-page="about"] .about-page-header { padding: clamp(20px, 3vw, 40px) var(--m); }
+body[data-seo-page="about"] :is(.about-home-link, .lang-switch .nav-contact, .lang-switch button, .lang-switch span) {
+  font: 400 clamp(14px, 1.05vw, 17px) / 1.2 var(--font-body);
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--ink);
+}
+body[data-seo-page="about"] .lang-switch { align-items: baseline; }
+body[data-seo-page="about"] .lang-switch .nav-contact { margin-right: 1.4em; }
+body[data-seo-page="about"] :is(.lang-switch .nav-contact, .lang-switch button) { opacity: 0.62; transition: opacity 0.25s ease; }
+body[data-seo-page="about"] :is(.lang-switch .nav-contact, .lang-switch button):is(:hover, :focus-visible, .is-active) { opacity: 1; }
+body[data-seo-page="about"] :is(.about-home-link, .lang-switch .nav-contact):is(:hover, :focus-visible) { outline: 0; text-decoration: underline; text-underline-offset: 4px; }
+/* section labels like "(01) A little introduction" */
+body[data-seo-page="about"] .about-preview-eyebrow {
+  font: 400 clamp(13px, 1vw, 15px) / 1.3 var(--font-body);
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--c-tint-e8e8ea-a55);
+}
+body[data-seo-page="about"] .about-photo-stack figcaption { font-size: 12px; }
+/* the library gets its own shade, like the projects on the homepage, running to the screen's edges */
+body[data-seo-page="about"] .about-page { padding-bottom: 0; }
+body[data-seo-page="about"] .creative-library {
+  margin-top: clamp(40px, 6vw, 72px);
+  padding: clamp(64px, 8vw, 110px) 0 clamp(72px, 9vw, 130px);
+  border-top: 0;
+  background: var(--c-tint-222126);
+  box-shadow: 0 0 0 100vmax var(--c-tint-222126);
+  clip-path: inset(0 -100vmax);
+}
+body[data-seo-page="about"] .site-copyright-bar { background: var(--c-gray-1c); }

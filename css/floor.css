@@ -77,9 +77,15 @@ body[data-seo-page="home"] .lang-switch span {
   text-transform: none;
   color: var(--ink);
 }
-.dust-side { position: absolute; z-index: 2; top: 50%; margin: 0; translate: 0 -50%; }
-.dust-name { left: var(--m); }
-.dust-role { right: var(--m); text-align: right; }
+/* three levels: the name is the headline, the role sits under it, the controls around the edge are a step smaller */
+.dust-nav a, .dust-menu, .dust-scroll,
+body[data-seo-page="home"] .lang-switch button,
+body[data-seo-page="home"] .lang-switch span { font-size: clamp(14px, 1.05vw, 17px); }
+/* the name and the role together, low on the left, answering "Scroll down" in the other corner */
+.dust-side { position: absolute; z-index: 2; left: var(--m); bottom: clamp(20px, 3vw, 40px); display: grid; gap: 0.7em; margin: 0; justify-items: start; text-align: left; }
+.dust-side p { margin: 0; }
+.dust-name { font-size: clamp(40px, 4.4vw, 76px); font-weight: 500; line-height: 0.95; letter-spacing: -0.03em; overflow-wrap: break-word; min-width: 0; }
+.dust-role { opacity: 0.68; }
 .dust-nav { position: absolute; z-index: 3; top: clamp(20px, 3vw, 40px); left: var(--m); display: flex; gap: 1.4em; }
 body[data-seo-page="home"] .site-header { top: clamp(20px, 3vw, 40px); padding: 0 var(--m); }
 .dust-nav a, .dust-scroll { text-decoration: none; opacity: 0.62; transition: opacity 0.25s ease; }
@@ -88,8 +94,12 @@ body[data-seo-page="home"] .lang-switch button { opacity: 0.62; }
 body[data-seo-page="home"] .lang-switch button.is-active, body[data-seo-page="home"] .lang-switch button:hover { opacity: 1; }
 .dust-scroll { position: absolute; z-index: 3; bottom: clamp(20px, 3vw, 40px); right: var(--m); }
 @media (max-width: 700px) {
-  .dust-side { top: 96px; translate: none; }
-  .dust-scroll { right: auto; left: 50%; translate: -50% 0; bottom: 20px; }
+  /* on a phone the name fills the top on two lines, so the portrait keeps the rest */
+  .dust-side { top: 92px; bottom: auto; gap: 0.6em; }
+  .dust-name { font-size: clamp(44px, 12vw, 52px); }
+  .dust-name span { display: block; }
+  .dust-role { font-size: 16px; }
+  .dust-scroll { right: auto; left: 50%; translate: -50% 0; bottom: 20px; text-shadow: 0 0 10px var(--paper), 0 0 18px var(--paper); }
 }
 .hero-dust .dust-side, .hero-dust .dust-nav, .hero-dust .dust-scroll, body[data-seo-page="home"] .site-header { transition: opacity 0.9s ease; }
 .hero-dust.is-intro:not(.is-ready) :is(.dust-side, .dust-nav, .dust-scroll) { opacity: 0; }
