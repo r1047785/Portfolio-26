@@ -7,3 +7,6 @@ Photos/
 # OS cruft
 .DS_Store
 Thumbs.db
+
+# Hallmark design-check records (local only)
+.hallmark/

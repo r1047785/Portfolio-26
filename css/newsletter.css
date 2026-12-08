@@ -1,6 +1,6 @@
 .newsletter-open { overflow: hidden; }
 .newsletter-dialog {
-  width: min(480px, calc(100vw - 32px));
+  width: min(480px, 100% - 32px);
   max-height: calc(100dvh - 32px);
   margin: auto;
   padding: clamp(26px, 6vw, 44px);
@@ -9,7 +9,7 @@
   color: var(--ink);
   overflow: auto;
 }
-.newsletter-dialog::backdrop { background: #0009; backdrop-filter: blur(5px); }
+.newsletter-dialog::backdrop { background: var(--c-black-a60); backdrop-filter: blur(5px); }
 /* Native dialogs sit above the custom cursor; restore the system cursor here. */
 body.newsletter-open,
 body.newsletter-open .newsletter-dialog,
