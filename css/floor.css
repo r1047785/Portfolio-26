@@ -84,7 +84,7 @@ body[data-seo-page="home"] .lang-switch span { font-size: clamp(14px, 1.05vw, 17
 /* the name and the role together, low on the left, answering "Scroll down" in the other corner */
 .dust-side { position: absolute; z-index: 2; left: var(--m); bottom: clamp(20px, 3vw, 40px); display: grid; gap: 0.7em; margin: 0; justify-items: start; text-align: left; }
 .dust-side p { margin: 0; }
-.dust-name { font-size: clamp(40px, 4.4vw, 76px); font-weight: 500; line-height: 0.95; letter-spacing: -0.03em; overflow-wrap: break-word; min-width: 0; }
+.dust-name { font-size: var(--title-page); font-weight: 400; line-height: 0.95; letter-spacing: -0.05em; overflow-wrap: break-word; min-width: 0; }   /* the same size as every page title */
 .dust-role { opacity: 0.68; }
 .dust-nav { position: absolute; z-index: 3; top: clamp(20px, 3vw, 40px); left: var(--m); display: flex; gap: 1.4em; }
 body[data-seo-page="home"] .site-header { top: clamp(20px, 3vw, 40px); padding: 0 var(--m); }
@@ -96,7 +96,6 @@ body[data-seo-page="home"] .lang-switch button.is-active, body[data-seo-page="ho
 @media (max-width: 700px) {
   /* on a phone the name fills the top on two lines, so the portrait keeps the rest */
   .dust-side { top: 92px; bottom: auto; gap: 0.6em; }
-  .dust-name { font-size: clamp(44px, 12vw, 52px); }
   .dust-name span { display: block; }
   .dust-role { font-size: 16px; }
   .dust-scroll { right: auto; left: 50%; translate: -50% 0; bottom: 20px; text-shadow: 0 0 10px var(--paper), 0 0 18px var(--paper); }
@@ -133,8 +132,8 @@ body[data-seo-page="home"] .about-statement {
   background: var(--c-tint-27262b);
   color: var(--c-tint-e8e8ea);
 }
-.about-label { margin: 0.6em 0 0; font: 400 clamp(13px, 1vw, 15px) / 1.3 "DM Sans", Arial, sans-serif; letter-spacing: -0.01em; color: var(--c-tint-e8e8ea-a55); }
-.about-num { margin-right: 0.4em; }
+/* the same small label as "My toolkit" and "Selected projects" */
+.about-label { margin: 0.6em 0 0; font: 400 10px / 1.3 "DM Sans", Arial, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--c-tint-e8e8ea-a58); }
 .about-big { max-width: 22ch; margin: 0; font: 400 clamp(30px, 4.3vw, 68px) / 1.12 "DM Sans", Arial, sans-serif; letter-spacing: -0.04em; color: var(--c-tint-e8e8ea); }
 .about-big.is-split .w { opacity: calc(0.16 + 0.84 * var(--lit, 0)); transition: opacity 0.15s linear; }
 .about-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--m); margin: clamp(56px, 8vh, 96px) 0 0; padding-top: 18px; border-top: 1px solid var(--c-tint-e8e8ea-a16); }

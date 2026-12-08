@@ -1185,7 +1185,7 @@ body[data-seo-page="home"] .hero-name {
   margin-bottom: 26px;
   font-size: 10px;
   text-transform: uppercase;
-  letter-spacing: 0.17em;
+  letter-spacing: 0.18em;
   color: var(--ink-dim);
 }
 .about-preview-link {
@@ -1390,7 +1390,7 @@ body[data-seo-page="home"] .hero-name {
   color: var(--c-gray-66);
   text-transform: uppercase;
   font-size: 10px;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.18em;
   margin-bottom: 24px;
 }
 .selected-work-heading h2 {
@@ -2074,12 +2074,12 @@ body[data-seo-page="about"] .lang-switch .nav-contact { margin-right: 1.4em; }
 body[data-seo-page="about"] :is(.lang-switch .nav-contact, .lang-switch button) { opacity: 0.62; transition: opacity 0.25s ease; }
 body[data-seo-page="about"] :is(.lang-switch .nav-contact, .lang-switch button):is(:hover, :focus-visible, .is-active) { opacity: 1; }
 body[data-seo-page="about"] :is(.about-home-link, .lang-switch .nav-contact):is(:hover, :focus-visible) { outline: 0; text-decoration: underline; text-underline-offset: 4px; }
-/* section labels like "(01) A little introduction" */
+/* section labels: the same small capitals as on the homepage */
 body[data-seo-page="about"] .about-preview-eyebrow {
-  font: 400 clamp(13px, 1vw, 15px) / 1.3 var(--font-body);
-  letter-spacing: -0.01em;
-  text-transform: none;
-  color: var(--c-tint-e8e8ea-a55);
+  font: 400 10px / 1.3 var(--font-body);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--c-tint-e8e8ea-a58);
 }
 body[data-seo-page="about"] .about-photo-stack figcaption { font-size: 12px; }
 /* the library gets its own shade, like the projects on the homepage, running to the screen's edges */
@@ -2100,3 +2100,25 @@ body[data-seo-page="about"] .site-copyright-bar { background: var(--c-gray-1c); 
 .screens-grid--five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 900px) { .screens-grid--five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .screens-grid--five { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; } }
+
+/* ---------- Titles: one size for the title of a page, one for the title of a section ---------- */
+:root {
+  --title-page: clamp(44px, 5.6vw, 80px);
+  --title-section: clamp(34px, 4vw, 60px);
+}
+.about-page h1,
+.project-title {
+  font-size: var(--title-page);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+.toolkit-heading h2,
+.selected-work-heading h2,
+.library-header h2,
+.about-offline h2 {
+  font-size: var(--title-section);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.05em;
+}
