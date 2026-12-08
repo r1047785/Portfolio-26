@@ -97,7 +97,7 @@ const translations = {
     "work.categoryweb": "Web Design &amp; Development",
     "work.categoryui": "UI/UX &amp; App",
     "work.tennis": "Tennis Blender Project",
-    "work.next": "NEXT",
+    "work.next": "NEXT Branding &amp; Web Development",
     "work.ba": "BA App Development",
 
     "image.home_hero": "A portrait of Yente made of thousands of white dots, with small lights circling the head",
@@ -249,7 +249,7 @@ const translations = {
     "work.categoryweb": "Webdesign &amp; Development",
     "work.categoryui": "UI/UX &amp; App",
     "work.tennis": "Tennis Blenderproject",
-    "work.next": "NEXT",
+    "work.next": "NEXT Branding &amp; webdevelopment",
     "work.ba": "BA Appontwikkeling",
 
     "image.home_hero": "Een portret van Yente uit duizenden witte puntjes, met kleine lichtjes die rond het hoofd zweven",
