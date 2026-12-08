@@ -73,4 +73,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yentevanhoudt.be/contact.html" />
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://yentevanhoudt.be/contact.html?lang=nl" />
   </url>
+  <url>
+    <loc>https://yentevanhoudt.be/work-disc.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yentevanhoudt.be/work-disc.html" />
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://yentevanhoudt.be/work-disc.html?lang=nl" />
+  </url>
+  <url>
+    <loc>https://yentevanhoudt.be/work-disc.html?lang=nl</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yentevanhoudt.be/work-disc.html" />
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://yentevanhoudt.be/work-disc.html?lang=nl" />
+  </url>
 </urlset>

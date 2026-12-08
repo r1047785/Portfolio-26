@@ -11,6 +11,7 @@
 - [Tennis Blender Project](https://yentevanhoudt.be/work-tennis.html): a tennis-themed 3D project in Blender with renders, custom style frames and a short animation.
 - [NEXT](https://yentevanhoudt.be/work-next.html): a custom-built website and content platform for a real youth-care client, made by a project team.
 - [Mobile app for Busleyden Atheneum](https://yentevanhoudt.be/work-ba-app.html): an app concept with campus discovery, school news and a student mini-game.
+- [Disc 3D Design & Positioning](https://yentevanhoudt.be/work-disc.html): a personal Blender project, still in progress, made with Claude AI: a MiniDisc in a clear case, lit and positioned as a studio product shot.
 
 ## Elsewhere
 - [LinkedIn](https://www.linkedin.com/in/yente-vh-72956a2ab/)

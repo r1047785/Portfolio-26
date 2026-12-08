@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="js/theme.js"></script>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        var isNav = sessionStorage.getItem("site-entered") === "1";
+        if (new URLSearchParams(window.location.search).get("lang") === "nl") {
+          document.documentElement.lang = "nl";
+        }
+        document.documentElement.classList.add(
+          isNav ? "is-nav-load" : "is-first-load",
+        );
+        sessionStorage.setItem("site-entered", "1");
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disc: 3D Design and Positioning | Yente Vanhoudt</title>
+    <meta
+      name="description"
+      content="A personal Blender project by Yente Vanhoudt, made with Claude AI: a MiniDisc in a clear case, lit and positioned as a studio product shot."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://yentevanhoudt.be/work-disc.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="nl-BE"
+      href="https://yentevanhoudt.be/work-disc.html?lang=nl"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://yentevanhoudt.be/work-disc.html"
+    />
+    <meta property="og:site_name" content="Yente Vanhoudt" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Disc: 3D Design and Positioning | Yente Vanhoudt"
+    />
+    <meta
+      property="og:description"
+      content="A personal Blender project by Yente Vanhoudt, made with Claude AI: a MiniDisc in a clear case, lit and positioned as a studio product shot."
+    />
+    <meta property="og:url" content="https://yentevanhoudt.be/work-disc.html" />
+    <meta
+      property="og:image"
+      content="https://yentevanhoudt.be/assets/work/disc/og.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="A MiniDisc with a swirling oil-slick surface in a clear case, standing on its edge on a dark studio floor"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="nl_BE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Disc: 3D Design and Positioning | Yente Vanhoudt"
+    />
+    <meta
+      name="twitter:description"
+      content="A personal Blender project by Yente Vanhoudt, made with Claude AI: a MiniDisc in a clear case, lit and positioned as a studio product shot."
+    />
+    <meta
+      name="twitter:image"
+      content="https://yentevanhoudt.be/assets/work/disc/og.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="A MiniDisc with a swirling oil-slick surface in a clear case, standing on its edge on a dark studio floor"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      (function () {
+        if (new URLSearchParams(location.search).get("lang") !== "nl") return;
+        var seo = {
+          title: "Disc: 3D-design en positionering | Yente Vanhoudt",
+          description:
+            "Een persoonlijk Blenderproject van Yente Vanhoudt, gemaakt met Claude AI: een MiniDisc in een doorzichtig doosje, belicht en gepositioneerd als studiofoto.",
+        };
+        document.title = seo.title;
+        var d = document.querySelector('meta[name="description"]');
+        if (d) d.content = seo.description;
+      })();
+    </script>
+    <link rel="stylesheet" href="css/theme.css" />
+  </head>
+  <body data-seo-page="disc">
+    <div class="loader" id="loader">
+      <span class="loader-mark">Yente Vanhoudt</span>
+      <span class="loader-spinner"></span>
+    </div>
+
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <header class="site-header reveal-up">
+      <div class="lang-switch">
+        <a class="nav-contact" id="nav-contact" href="contact.html" data-i18n="nav.contact">Contact</a>
+        <button type="button" data-lang="en">EN</button>
+        <span>/</span>
+        <button type="button" data-lang="nl">NL</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="project-hero reveal-up">
+        <p class="section-label" data-i18n="disc.label">
+          <strong>Work</strong><br />Personal project
+        </p>
+        <h1 class="project-title" data-i18n="disc.title">
+          Disc 3D Design &amp; Positioning
+        </h1>
+        <p class="project-brief" data-i18n="disc.brief">
+          A personal project I'm still working on: a MiniDisc in a clear case,
+          built and lit in Blender. I made it together with Claude AI. Claude
+          did part of the modelling, I did the lighting and the positioning.
+          Next, I want to turn the disc into an animation.
+        </p>
+      </section>
+
+      <figure class="project-image project-image--portrait">
+        <img
+          src="assets/work/disc/productshot.webp"
+          width="1440"
+          height="1800"
+          data-i18n-alt="image.disc_render"
+          alt="A MiniDisc with a swirling oil-slick surface in a clear case, standing on its edge on a dark studio floor"
+        />
+      </figure>
+
+      <section class="project-moodboard-section">
+        <h2 class="section-label" data-i18n="disc.variants_label">
+          <strong>Variants</strong><br />Five covers
+        </h2>
+        <p class="project-brief project-brief--narrow" data-i18n="disc.variants_brief">
+          The disc already has five covers, first made for the header
+          prototype: Oil Slick, Ultraviolet, Cell Pour, Engraved and Side A.
+          Oil Slick is the one in the render. The others will get their own
+          renders, and I want to try new covers too.
+        </p>
+      </section>
+
+      <section class="screens-section">
+        <div class="screens-grid screens-grid--five">
+          <figure class="screen-card">
+            <img src="assets/work/disc/cover-oil-slick.webp" width="800" height="800" loading="lazy" decoding="async" data-i18n-alt="image.disc_cover_oil_slick" alt="The Oil Slick cover in its clear case" />
+            <figcaption>Oil Slick</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/work/disc/cover-ultraviolet.webp" width="800" height="800" loading="lazy" decoding="async" data-i18n-alt="image.disc_cover_ultraviolet" alt="The Ultraviolet cover in its clear case" />
+            <figcaption>Ultraviolet</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/work/disc/cover-cell-pour.webp" width="800" height="800" loading="lazy" decoding="async" data-i18n-alt="image.disc_cover_cell_pour" alt="The Cell Pour cover in its clear case" />
+            <figcaption>Cell Pour</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/work/disc/cover-engraved.webp" width="800" height="800" loading="lazy" decoding="async" data-i18n-alt="image.disc_cover_engraved" alt="The Engraved cover in its clear case" />
+            <figcaption>Engraved</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/work/disc/cover-side-a.webp" width="800" height="800" loading="lazy" decoding="async" data-i18n-alt="image.disc_cover_side_a" alt="The Side A cover in its clear case" />
+            <figcaption>Side A</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="process-section">
+        <h2 class="section-label" data-i18n="disc.process_label">
+          <strong>Process</strong><br />How we worked on it
+        </h2>
+
+        <div class="process-list">
+          <div class="process-track"></div>
+
+          <div class="process-item process-item--left">
+            <span class="process-dot"></span>
+            <div class="process-card">
+              <h3 data-i18n="disc.process1_title">1. The idea</h3>
+              <p data-i18n="disc.process1_desc">
+                The disc started as a spinning MiniDisc in an earlier header
+                prototype for this portfolio, with five covers to flip through.
+                We took the Oil Slick cover out of the browser and into Blender.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-item process-item--right">
+            <span class="process-dot"></span>
+            <div class="process-card">
+              <h3 data-i18n="disc.process2_title">2. Modelling, with Claude AI</h3>
+              <p data-i18n="disc.process2_desc">
+                Claude did part of the modelling: the clear case at real size
+                (73.6 × 73.6 × 5.8 mm), the raised rings, the hub with its four
+                holes and the small type around the rim, all measured from the
+                web version.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-item process-item--left">
+            <span class="process-dot"></span>
+            <div class="process-card">
+              <h3 data-i18n="disc.process3_title">3. The Oil Slick surface</h3>
+              <p data-i18n="disc.process3_desc">
+                The disc got a material like a film of oil: swirling, stretched
+                noise with thin rainbow colours in places and fine grooves, like
+                a record.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-item process-item--right">
+            <span class="process-dot"></span>
+            <div class="process-card">
+              <h3 data-i18n="disc.process4_title">4. Light and positioning</h3>
+              <p data-i18n="disc.process4_desc">
+                I set up the shot: the case standing on its edge, turned towards
+                the light, on a seamless studio backdrop. A big softbox from the
+                front left runs its reflection over the disc, two tall strips
+                behind it draw the bright edges of the clear plastic, and a soft
+                glow lifts the backdrop.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-item process-item--left">
+            <span class="process-dot"></span>
+            <div class="process-card">
+              <h3 data-i18n="disc.process5_title">5. Next: animation and variants</h3>
+              <p data-i18n="disc.process5_desc">
+                I'm still working on this project. Next up is an animation of
+                the disc, and more versions of this render.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <a href="index.html#work" class="back-link reveal-up" data-i18n="backlink"
+        ><svg class='ui-arrow' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M19 12H5m7-7-7 7 7 7'/></svg> Back to Work</a
+      >
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <h2 class="section-label" data-i18n="footer.label">
+        <strong>Contact</strong><br />Let's talk
+      </h2>
+      <a class="footer-email" href="mailto:yentevanhoudt@icloud.com"
+        >yentevanhoudt@icloud.com</a
+      >
+      <p class="footer-contact-page"><a class="footer-social-link" id="footer-contact-page" href="contact.html" style="display:inline-flex"><span data-i18n="contact.open">Contact page</span><span class="footer-social-arrow" aria-hidden="true">→</span></a></p>
+      <p class="site-copyright">&copy; <span class="copy-year">2026</span> Yente Vanhoudt. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/consent.js"></script>
+  </body>
+</html>
