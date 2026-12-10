@@ -2097,7 +2097,7 @@ body[data-seo-page="about"] .site-copyright-bar { background: var(--c-gray-1c); 
 /* a standing render (the disc) is shown at a calm width instead of the full container */
 .project-image--portrait img { max-width: min(100%, 760px); margin-inline: auto; }
 /* the standing disc animation fits on one screen */
-.project-video--tall { width: auto; height: auto; max-width: min(100%, 620px); max-height: 86vh; }
+.project-video--tall { width: auto; height: auto; max-width: min(100%, 400px); max-height: 70vh; }
 /* five covers side by side on the disc page, two per row on a phone */
 .screens-grid--five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 900px) { .screens-grid--five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
