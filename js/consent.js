@@ -2,7 +2,7 @@
 (() => {
   const MEASUREMENT_ID = "G-W6LN5YFFEK";
   // Google Tag Manager container. Empty: GA4 loads directly. Filled in (GTM-XXXXXXX): GA4 comes from the container.
-  const GTM_ID = "";
+  const GTM_ID = "GTM-5DHD7QBN";
   const CLARITY_ID = "zi72jvv65n";
   // Do not record my own local testing in Analytics or Clarity.
   const isLocalhost = ["localhost", "127.0.0.1", ""].includes(location.hostname);
