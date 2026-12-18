@@ -28,6 +28,7 @@
     previousFocus = document.activeElement;
     dialog.showModal();
     document.body.classList.add('newsletter-open');
+    window.trackEvent?.('newsletter_open');
     error.hidden = true;
     submit.disabled = true;
     try { await loadForm(); submit.disabled = false; }
@@ -39,6 +40,7 @@
     success.style.display = 'block';
     success.focus();
     save({ subscribed: true });
+    window.trackEvent?.('newsletter_signup');
   };
   form.addEventListener('submit', event => {
     if (submit.disabled || !form.checkValidity()) event.preventDefault();

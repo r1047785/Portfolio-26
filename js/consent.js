@@ -1,10 +1,24 @@
 // Cookie consent for every page: Google Analytics and Microsoft Clarity load only after "Accepteren".
 (() => {
   const MEASUREMENT_ID = "G-W6LN5YFFEK";
+  // Google Tag Manager container. Empty: GA4 loads directly. Filled in (GTM-XXXXXXX): GA4 comes from the container.
+  const GTM_ID = "";
   const CLARITY_ID = "zi72jvv65n";
-  // Do not record my own local testing in Clarity.
+  // Do not record my own local testing in Analytics or Clarity.
   const isLocalhost = ["localhost", "127.0.0.1", ""].includes(location.hostname);
   const STORAGE_KEY = "portfolio_cookie_consent";
+
+  // Google Consent Mode: every kind of storage is refused until the visitor accepts.
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () {
+    window.dataLayer.push(arguments);
+  };
+  window.gtag("consent", "default", {
+    analytics_storage: "denied",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+  });
 
   const css = `
     .cookie-banner {
@@ -102,6 +116,7 @@
   const analyticsCheckbox = document.getElementById("analytics-consent");
 
   let analyticsLoaded = false;
+  let measuring = false;
 
   function loadClarity() {
     if (isLocalhost || window.clarity) return;
@@ -113,29 +128,59 @@
   }
 
   function loadAnalytics() {
+    measuring = true;
+    window["ga-disable-" + MEASUREMENT_ID] = false;
+    // Only analytics is allowed; advertising storage stays refused.
+    window.gtag("consent", "update", { analytics_storage: "granted" });
+    if (typeof window.clarity === "function") window.clarity("consent");
     if (analyticsLoaded) return;
     analyticsLoaded = true;
-    window["ga-disable-" + MEASUREMENT_ID] = false;
 
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () {
-      window.dataLayer.push(arguments);
-    };
-    window.gtag("js", new Date());
-    window.gtag("config", MEASUREMENT_ID);
-
-    const script = document.createElement("script");
-    script.async = true;
-    script.src =
-      "https://www.googletagmanager.com/gtag/js?id=" +
-      encodeURIComponent(MEASUREMENT_ID);
-    document.head.appendChild(script);
+    if (!isLocalhost) {
+      const script = document.createElement("script");
+      script.async = true;
+      if (GTM_ID) {
+        // GA4 and the events are configured inside the Tag Manager container.
+        window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+        script.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(GTM_ID);
+      } else {
+        window.gtag("js", new Date());
+        window.gtag("config", MEASUREMENT_ID);
+        script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(MEASUREMENT_ID);
+      }
+      document.head.appendChild(script);
+    }
 
     loadClarity();
   }
 
+  // Sends one meaningful interaction to GA4, only after consent and never with personal data.
+  function track(name, params = {}) {
+    if (!measuring) return;
+    if (GTM_ID) window.dataLayer.push({ event: name, ...params });
+    else window.gtag("event", name, params);
+  }
+  window.trackEvent = track;
+
+  // The clicks that matter for my funnel: contact, social profiles, projects and the live NEXT site.
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("a[href]");
+    if (!link) return;
+    const href = link.getAttribute("href");
+    const where = link.closest("footer") ? "footer" : link.closest("header, nav, .dust-nav") ? "menu" : "page";
+    const project = (href.match(/work-([a-z-]+)\.html/) || [])[1];
+    if (href.startsWith("mailto:")) track("contact_click", { link_location: where });
+    else if (href.includes("linkedin.com")) track("linkedin_click", { link_location: where });
+    else if (href.includes("instagram.com")) track("instagram_click", { link_location: where });
+    else if (/(^|\/)contact\.html/.test(href)) track("contact_page_click", { link_location: where });
+    else if (href.includes("next-5fda.onrender.com")) track("live_site_click", { project: "next" });
+    else if (project) track("project_click", { project, link_location: where });
+  });
+
   function stopAnalytics() {
     // Stops any measurement on this page and removes the Google and Clarity cookies.
+    window.gtag("consent", "update", { analytics_storage: "denied" });
+    measuring = false;
     if (typeof window.clarity === "function") window.clarity("consent", false);
     window["ga-disable-" + MEASUREMENT_ID] = true;
     document.cookie.split(";").forEach((cookie) => {
