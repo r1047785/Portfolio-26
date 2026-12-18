@@ -51,7 +51,78 @@
 (function(){if(new URLSearchParams(location.search).get('lang')!=='nl')return;var seo={"title":"Mobiele app voor Busleyden Atheneum | Yente Vanhoudt","description":"Ontdek een appconcept voor Busleyden Atheneum met campusinformatie, schoolnieuws en een mini-game voor leerlingen."};document.title=seo.title;var d=document.querySelector('meta[name="description"]');if(d)d.content=seo.description;})();
 </script>
   <link rel="stylesheet" href="css/theme.css" />
-  </head>
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CreativeWork",
+            "@id": "https://yentevanhoudt.be/work-ba-app.html#project",
+            "name": "Mobile App for Busleyden Atheneum",
+            "description": "Explore a mobile app concept for Busleyden Atheneum, with campus discovery, school news and a student mini-game.",
+            "url": "https://yentevanhoudt.be/work-ba-app.html",
+            "image": "https://yentevanhoudt.be/assets/work/ba-app/campus.webp",
+            "inLanguage": [
+              "en",
+              "nl-BE"
+            ],
+            "creator": {
+              "@id": "https://yentevanhoudt.be/#person"
+            },
+            "genre": "Mobile app design"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://yentevanhoudt.be/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Work",
+                "item": "https://yentevanhoudt.be/#work"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Mobile App for Busleyden Atheneum",
+                "item": "https://yentevanhoudt.be/work-ba-app.html"
+              }
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://yentevanhoudt.be/#person",
+            "name": "Yente Vanhoudt",
+            "url": "https://yentevanhoudt.be/",
+            "jobTitle": "Web Designer and Digital Experience Design Student",
+            "homeLocation": {
+              "@type": "Place",
+              "name": "Mechelen, Belgium"
+            },
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Thomas More"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/yente-vh-72956a2ab/",
+              "https://www.instagram.com/yentevh/"
+            ],
+            "knowsAbout": [
+              "Web design",
+              "Web development",
+              "UI/UX design",
+              "3D design"
+            ]
+          }
+        ]
+      }
+    </script>
+</head>
   <body data-seo-page="ba">
     <div class="loader" id="loader">
       <span class="loader-mark">Yente Vanhoudt</span>
