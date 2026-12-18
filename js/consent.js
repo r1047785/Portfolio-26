@@ -174,6 +174,8 @@
     else if (href.includes("instagram.com")) track("instagram_click", { link_location: where });
     else if (/(^|\/)contact\.html/.test(href)) track("contact_page_click", { link_location: where });
     else if (href.includes("next-5fda.onrender.com")) track("live_site_click", { project: "next" });
+    else if (href.includes("portfolio-hamza-xd.vercel.app")) track("teammate_click", { teammate: "hamza", project: "next" });
+    else if (href.includes("jefvereecke.be")) track("teammate_click", { teammate: "jef_vereecke", project: "next" });
     else if (project) track("project_click", { project, link_location: where });
   });
 

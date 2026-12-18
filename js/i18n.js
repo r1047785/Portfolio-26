@@ -164,6 +164,8 @@ const translations = {
     "next.live_brief": "The site is live and deployed — built and shipped by the four of us,\n      start to finish.",
     "next.cta": "Visit the live site <svg class='ui-arrow' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M5 12h14m-7-7 7 7-7 7'/></svg>",
     "next.cta_note": "Hosted on a free tier, so the first load can take a few seconds to spin up.",
+    "next.team_label": "<strong>Team</strong><br>Made with",
+    "next.team_brief": "NEXT was built by a team of four. Two of my teammates also show their work online:",
 
     "ba.label": "<strong>Work</strong><br>BA App development",
     "ba.title": "A Mobile App for Busleyden Atheneum",
@@ -341,6 +343,8 @@ const translations = {
     "next.live_brief": "De site is live en online — door ons vieren zelf gebouwd en\n      opgeleverd, van begin tot eind.",
     "next.cta": "Bezoek de live site <svg class='ui-arrow' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M5 12h14m-7-7 7 7-7 7'/></svg>",
     "next.cta_note": "Gehost op een gratis tier, dus de eerste keer laden kan enkele seconden duren.",
+    "next.team_label": "<strong>Team</strong><br>Gemaakt met",
+    "next.team_brief": "NEXT werd gebouwd door een team van vier. Twee van mijn teamgenoten tonen hun werk ook online:",
 
     "ba.label": "<strong>Werk</strong><br>BA App development",
     "ba.title": "Een mobiele app voor Busleyden Atheneum",
