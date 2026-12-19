@@ -6,6 +6,7 @@ if (launches.length && dialog && host && typeof dialog.showModal === "function")
   const title = dialog.querySelector("#experiment-title");
   const separateLink = dialog.querySelector('[data-i18n="library.openSeparate"]');
   const close = dialog.querySelector("[data-experiment-close]");
+  const notes = dialog.querySelectorAll("[data-note]");
   const cleanup = () => {
     // Removing the iframe tears down its WebGL/WebGPU context, animation and listeners.
     host.replaceChildren();
@@ -19,6 +20,9 @@ if (launches.length && dialog && host && typeof dialog.showModal === "function")
     const name = launch.dataset.experimentTitle || launch.querySelector(".experiment-name").textContent.trim();
     title.textContent = name;
     separateLink.href = launch.href;
+    // every artwork can bring its own line of help; both lines are in the page, so they follow the language
+    const note = launch.dataset.experimentNote || "library.viewerNote";
+    notes.forEach((line) => { line.hidden = line.dataset.i18n !== note; });
     const frame = document.createElement("iframe");
     frame.src = launch.href;
     frame.title = name;
