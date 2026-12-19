@@ -2128,3 +2128,21 @@ body[data-seo-page="about"] .site-copyright-bar { background: var(--c-gray-1c); 
 /* the teammates' portfolios on the NEXT page, side by side under the live site */
 .project-team-section { padding-top: 0; }
 .project-team-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 48px; margin: 8px 0 0; padding: 0; list-style: none; }
+
+/* ---------- The featured experiment: first and twice as big, so the other four fit beside it ---------- */
+.library-project-grid .library-experiment--featured { grid-column: span 2; grid-row: span 2; }
+.library-project-grid .library-experiment--featured .experiment-card-copy { padding: clamp(16px, 2vw, 28px); }
+.library-project-grid .library-experiment--featured .experiment-name { font-size: clamp(24px, 2.8vw, 40px); letter-spacing: -0.04em; }
+.library-project-grid .library-experiment--featured .experiment-name .ui-arrow { width: 24px; height: 24px; }
+.experiment-badge {
+  position: absolute;
+  z-index: 2;
+  top: clamp(12px, 1.6vw, 20px);
+  left: clamp(12px, 1.6vw, 20px);
+  padding: 7px 10px;
+  background: var(--c-white);
+  color: var(--c-gray-11);
+  font: 500 10px / 1 var(--font-body);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
