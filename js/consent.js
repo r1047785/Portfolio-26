@@ -167,7 +167,8 @@
     const link = event.target.closest("a[href]");
     if (!link) return;
     const href = link.getAttribute("href");
-    const where = link.closest("footer") ? "footer" : link.closest("header, nav, .dust-nav") ? "menu" : "page";
+    // data-track names a specific link (an experiment); otherwise the part of the page it sits in
+    const where = link.dataset.track || (link.closest("footer") ? "footer" : link.closest("header, nav, .dust-nav") ? "menu" : "page");
     const project = (href.match(/work-([a-z-]+)\.html/) || [])[1];
     if (href.startsWith("mailto:")) track("contact_click", { link_location: where });
     else if (href.includes("linkedin.com")) track("linkedin_click", { link_location: where });
