@@ -471,12 +471,12 @@ const translations = {
       image: "/assets/work/tennis/styleframe-02.webp",
       en: {
         title: "Tennis Blender Project: 3D Motion | Yente Vanhoudt",
-        description: "Explore Yente Vanhoudt's tennis-themed Blender project through 3D renders, custom style frames and a short animation.",
+        description: "Explore Yente Vanhoudt's tennis-themed Blender project through 3D renders and custom style frames.",
         imageAlt: translations.en["image.tennis_style2"],
       },
       nl: {
         title: "Tennisproject in Blender: 3D Motion | Yente Vanhoudt",
-        description: "Bekijk Yentes tennisproject in Blender, met 3D-renders, eigen stijlbeelden en een korte animatie in warme gravelkleuren.",
+        description: "Bekijk Yentes tennisproject in Blender, met 3D-renders en eigen stijlbeelden in warme gravelkleuren.",
         imageAlt: translations.nl["image.tennis_style2"],
       },
     },
